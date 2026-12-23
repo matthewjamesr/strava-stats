@@ -5655,6 +5655,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 11,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12575,6 +12582,15 @@
           "distance": 5315.7,
           "elevation_gain": 32.0,
           "moving_time": 1818.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            21445777056
+          ],
+          "count": 1,
+          "distance": 8056.3,
+          "elevation_gain": 44.0,
+          "moving_time": 2783.0
         }
       },
       "WalkHike": {
@@ -12799,7 +12815,7 @@
       }
     }
   },
-  "generated_at": "2026-12-22T20:41:43.907924+00:00",
+  "generated_at": "2026-12-23T20:27:46.838567+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
