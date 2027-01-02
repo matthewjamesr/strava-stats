@@ -5690,6 +5690,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2027-01-02",
+      "hour": 10,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -12877,9 +12884,22 @@
           "moving_time": 2704.0
         }
       }
+    },
+    "2027": {
+      "Run": {
+        "2027-01-02": {
+          "activity_ids": [
+            21559613320
+          ],
+          "count": 1,
+          "distance": 10264.0,
+          "elevation_gain": 161.0,
+          "moving_time": 4638.0
+        }
+      }
     }
   },
-  "generated_at": "2027-01-01T21:35:43.269773+00:00",
+  "generated_at": "2027-01-02T19:53:19.136276+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
